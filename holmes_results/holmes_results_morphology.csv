@@ -1,0 +1,5 @@
+subfield,phenomena,AP,DSTG,RP,RoPE
+morphology,anaphor agreement,\textbf{0.68},0.65,\textbf{0.68},0.65
+morphology,determiner noun agreement,\textbf{0.54},\textbf{0.54},\textbf{0.54},\textbf{0.54}
+morphology,irregular forms,0.80,\textbf{0.86},0.80,0.80
+morphology,subject-verb agreement,0.54,\textbf{0.58},0.54,0.54

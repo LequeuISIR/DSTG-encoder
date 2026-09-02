@@ -1,0 +1,17 @@
+tf32: True
+mixed_precision: bf16
+resume: True
+disable_tqdm: False
+max_steps: 1000000
+gradient_accumulation_steps: 1
+gradient_clipping: 1
+entropy_regularization_lambda: 0
+regularization_type: complex
+biais_only_regularization: False
+accelerate:
+  save_steps: 1000
+  max_ckpt: 5
+model:
+  save_steps: 10000
+  max_ckpt: 1000
+dir: logs/checkpoints

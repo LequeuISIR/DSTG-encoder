@@ -1,0 +1,11 @@
+subfield,phenomena,AP,DSTG,RP,RoPE
+reasoning,age comparison ,0.42,0.41,0.42,\textbf{0.46}
+reasoning,always never,\textbf{0.44},\textbf{0.44},\textbf{0.44},\textbf{0.44}
+reasoning,antonym negation,\textbf{0.52},0.51,\textbf{0.52},0.50
+reasoning,encyclopedic composition,0.40,\textbf{0.41},0.40,0.40
+reasoning,multi-hop composition,\textbf{0.40},\textbf{0.40},\textbf{0.40},\textbf{0.40}
+reasoning,negation,0.52,\textbf{0.53},0.52,0.51
+reasoning,object comparision,0.48,\textbf{0.49},0.48,0.47
+reasoning,property conjunction,0.40,0.40,0.40,\textbf{0.41}
+reasoning,speculation,0.44,\textbf{0.46},0.44,0.40
+reasoning,taxonomy conjunction,\textbf{0.41},0.40,\textbf{0.41},0.40

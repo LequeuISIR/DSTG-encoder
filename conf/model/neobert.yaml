@@ -1,0 +1,14 @@
+rope: True
+rms_norm: True
+hidden_act: swiglu
+dropout_prob: 0
+norm_eps: 1e-05
+embedding_init_range: 0.02
+decoder_init_range: 0.02
+classifier_init_range: 0.02
+num_hidden_layers: 12
+num_attention_heads : 12
+hidden_size: 720
+flash_attention: false
+attention_ativation: softmax
+relative_pos_bias: false

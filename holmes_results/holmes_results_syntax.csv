@@ -1,0 +1,22 @@
+subfield,phenomena,AP,DSTG,RP,RoPE
+syntax,anaphor agreement,0.65,0.63,0.65,\textbf{0.66}
+syntax,argument structure,0.72,\textbf{0.73},0.72,0.72
+syntax,bigram-shift,0.76,\textbf{0.78},0.76,0.76
+syntax,binding,0.71,\textbf{0.77},0.71,0.72
+syntax,case,\textbf{0.89},0.72,\textbf{0.89},0.74
+syntax,constituent parsing,0.80,\textbf{0.87},0.80,0.83
+syntax,control / raising,0.81,\textbf{0.82},0.81,0.80
+syntax,deoncausative-inchoative alternation ,0.77,\textbf{0.81},0.77,0.74
+syntax,ellipsis,0.63,\textbf{0.65},0.63,0.64
+syntax,filler gap,0.85,\textbf{0.94},0.85,0.87
+syntax,island effects,0.73,\textbf{0.79},0.73,0.72
+syntax,local attractor,\textbf{0.66},0.65,\textbf{0.66},0.63
+syntax,negative polarity item licensing,0.80,\textbf{0.82},0.80,0.81
+syntax,object number,0.78,\textbf{0.79},0.78,0.77
+syntax,part-of-speech,0.62,\textbf{0.71},0.62,0.63
+syntax,readability,0.22,\textbf{0.27},0.22,0.20
+syntax,sentence length,\textbf{0.05},\textbf{0.05},\textbf{0.05},\textbf{0.05}
+syntax,subject number,0.78,\textbf{0.79},0.78,0.78
+syntax,subject-verb agreement,0.52,\textbf{0.55},0.52,0.52
+syntax,top-constituent-task,0.35,\textbf{0.47},0.35,0.37
+syntax,tree-depth ,0.22,\textbf{0.27},0.22,0.23
