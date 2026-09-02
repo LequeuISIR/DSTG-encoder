@@ -5,13 +5,15 @@ This repository contains the official implementation, experiment scripts, evalua
 > **Give it Space! Explicit Disentangling of Positional and Semantic Representations in Encoders**  
 > *[Pierre-Antoine Lequeu](https://palequeu.github.io/), [Camille Barboule](https://www.linkedin.com/in/camille-barboule-353829147/), [Benjamin Piwowarski](https://www.piwowarski.fr/)*  
 > Sorbonne Université, CNRS, ISIR & Orange Innovation  
-> [preprint](https://arxiv.org/abs/2605.30022) 
+> [ArXiv preprint](https://arxiv.org/abs/2605.30022) 
 
 accepted at **EMNLP 2026 Main Conference**.
 
 This codebase is built upon and extends [NeoBERT](https://arxiv.org/abs/2502.19587) to implement **DSTG-NeoBERT**, an encoder Transformer that explicitly decouples semantic, absolute positional (AP), and relative positional (RP) representation streams. Note that the original name of DSTG-NeoBERT is PosBERT, so most references to it in the code is under the name PosBERT or PosNeoBERT.
 
 The repository uses `uv` as python environment manager, and it is strongly recommended to use it. To initialize the environment, simply type `uv sync`. Then, all python files can be run using `uv run script.py` instead of `python script.py`. 
+
+You can contact me (Pierre-Antoine Lequeu) at lequeu@isir.upmc.fr if you have any question or inquiry. I'll be more than happy to discuss :) 
 
 ---
 
