@@ -15,6 +15,8 @@ The repository uses `uv` as python environment manager, and it is strongly recom
 
 You can contact me (Pierre-Antoine Lequeu) at lequeu@isir.upmc.fr if you have any question or inquiry. I'll be more than happy to discuss :) 
 
+The following parts of the README are agent-generated. I overviewed them and corrected some mistakes, but I might have missed others.
+
 ---
 
 ## 📁 Repository Structure Overview
